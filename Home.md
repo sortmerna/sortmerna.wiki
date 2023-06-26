@@ -1,3 +1,1 @@
-The manual is available as part of the repo (view locally on your machine).
-
-[https://github.com/biocore/sortmerna/tree/master/docs/web](https://github.com/biocore/sortmerna/tree/master/docs/web)
+The SortMeRNA documentation can be found on it's [Read The docs Page](https://sortmerna.readthedocs.io/en/latest/index.html#). For general discussion regarding documentation, please see [Issue #315](https://github.com/sortmerna/sortmerna/issues/315).
